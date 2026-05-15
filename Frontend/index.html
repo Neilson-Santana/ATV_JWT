@@ -2,22 +2,33 @@
 <html lang="pt-BR">
 <head>
     <meta charset="UTF-8">
-    <title>Login JWT</title>
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Login - React Arcade</title>
     <link rel="stylesheet" href="style.css">
 </head>
 <body>
+
     <div class="container">
-        <header>
-            <h2>Login Sistema</h2>
-            <p>Digite usuário e senha para acessar a página do aluno.</p>
-        </header>
-        <form id="login-form">
-            <input type="text" id="username" placeholder="Usuário" required autocomplete="username">
-            <input type="password" id="password" placeholder="Senha" required autocomplete="current-password">
-            <button type="submit">Entrar</button>
+        <div class="logo-container">
+            <img src="https://cdn-icons-png.flaticon.com/512/12689/12689721.png" alt="Token Icon" style="width: 100px; filter: drop-shadow(0 0 10px #4fc3f7);">
+        </div>
+
+        <h2 style="margin-top: 15px; font-size: 1.5rem; color: #fff;">Autenticação JWT</h2>
+        <p style="font-size: 0.8rem; color: #aaa; margin-bottom: 30px;">Faça seu login</p>
+        
+        <form id="login-form" style="text-align: left;">
+            <label style="font-size: 0.8rem; color: #ccc; margin-left: 5px; display: block; margin-bottom: 5px;">Usuário</label>
+            <input type="text" id="username" placeholder="Ex: Atividade-JWT" required>
+            
+            <label style="font-size: 0.8rem; color: #ccc; margin-left: 5px; display: block; margin-bottom: 5px; margin-top: 15px;">Senha</label>
+            <input type="password" id="password" placeholder="Digite sua senha" required>
+            
+            <button class="bnt-inicio" type="submit">ENTRAR</button>
         </form>
-        <p id="login-message"></p>
+
+        <p id="login-message" style="color: #ff5252; font-size: 0.8rem; margin-top: 10px;"></p>
     </div>
+
     <script src="script.js"></script>
 </body>
 </html>
